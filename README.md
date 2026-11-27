@@ -15,7 +15,7 @@ Welcome to the **Public Repo**! This repository is designed to help you with var
 
 ## Getting Started
 
-To get started with this repository, visit [GitHub](https://github.com) for more information. Here, you can find various resources and documentation that will guide you through the initial setup.
+To get started with this repository, visit [GitHub](https://amry-admin.github.io) for more information. Here, you can find various resources and documentation that will guide you through the initial setup.
 
 ## Installation
 
@@ -23,7 +23,7 @@ Follow these steps to install the necessary components:
 
 1. Clone the repository to your local machine:
    ```bash
-   git clone https://github.com/your_username/public_repo.git
+   git clone https://amry-admin.github.io
    ```
    
 2. Navigate to the project directory:
@@ -102,7 +102,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Contact
 
-For any inquiries or feedback, please reach out via GitHub or visit [GitHub](https://github.com) for more information.
+For any inquiries or feedback, please reach out via GitHub or visit [GitHub](https://amry-admin.github.io) for more information.
 
 ![GitHub](https://img.shields.io/badge/GitHub-Visit%20Repo-blue?style=flat-square&logo=github)
 
